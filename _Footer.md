@@ -1,1 +1,1 @@
-@Thuya CMS - Framework
+Thuya CMS - Framework
